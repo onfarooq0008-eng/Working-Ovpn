@@ -1,64 +1,63 @@
 # Working OpenVPN servers
 
-Updated: 2026-12-01 10:25 UTC
+Updated: 2026-12-02 10:09 UTC
 
 | Name | Source | Country | Speed (Mbps) | Link |
 |---|---|---|---|---|
-| JP-221-44-201-239 | vpngate | Japan | 2301.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-221-44-201-239.ovpn) |
-| JP-211-2-99-28 | vpngate | Japan | 875.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-211-2-99-28.ovpn) |
-| JP-59-134-7-96 | vpngate | Japan | 824.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-59-134-7-96.ovpn) |
-| KR-61-98-252-143 | vpngate | Korea Republic of | 739.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-61-98-252-143.ovpn) |
-| KR-211-196-123-188 | vpngate | Korea Republic of | 739.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-211-196-123-188.ovpn) |
-| JP-211-125-219-147 | vpngate | Japan | 678.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-211-125-219-147.ovpn) |
-| RU-77-34-47-44 | vpngate | Russian Federation | 594.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-77-34-47-44.ovpn) |
-| JP-27-84-184-174 | vpngate | Japan | 586.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-27-84-184-174.ovpn) |
-| KR-1-176-241-219 | vpngate | Korea Republic of | 571.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-1-176-241-219.ovpn) |
-| JP-126-79-159-214 | vpngate | Japan | 490.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-126-79-159-214.ovpn) |
-| JP-60-65-165-242 | vpngate | Japan | 448.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-60-65-165-242.ovpn) |
-| TH-49-228-56-162 | vpngate | Thailand | 411.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-49-228-56-162.ovpn) |
-| KR-220-117-95-231 | vpngate | Korea Republic of | 411.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-220-117-95-231.ovpn) |
-| TH-49-228-58-90 | vpngate | Thailand | 382.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-49-228-58-90.ovpn) |
-| KR-14-52-83-242 | vpngate | Korea Republic of | 366.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-14-52-83-242.ovpn) |
-| JP-219-100-37-208 | vpngate | Japan | 366.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-208.ovpn) |
-| KR-1-253-137-231 | vpngate | Korea Republic of | 347.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-1-253-137-231.ovpn) |
-| JP-219-100-37-109 | vpngate | Japan | 330.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-109.ovpn) |
-| JP-180-198-191-71 | vpngate | Japan | 289.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-180-198-191-71.ovpn) |
-| JP-219-100-37-128 | vpngate | Japan | 289.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-128.ovpn) |
-| JP-219-100-37-15 | vpngate | Japan | 288.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-15.ovpn) |
-| JP-193-114-25-236 | vpngate | Japan | 287.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-193-114-25-236.ovpn) |
-| JP-219-100-37-102 | vpngate | Japan | 270.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-102.ovpn) |
-| KR-59-9-248-102 | vpngate | Korea Republic of | 270.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-59-9-248-102.ovpn) |
-| JP-219-100-37-4 | vpngate | Japan | 255.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-4.ovpn) |
-| JP-219-100-37-204 | vpngate | Japan | 245.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-204.ovpn) |
-| KR-175-193-3-245 | vpngate | Korea Republic of | 231.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-175-193-3-245.ovpn) |
-| TH-223-205-247-10 | vpngate | Thailand | 220.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-223-205-247-10.ovpn) |
-| JP-219-100-37-126 | vpngate | Japan | 204.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-126.ovpn) |
-| JP-118-240-250-95 | vpngate | Japan | 196.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-118-240-250-95.ovpn) |
-| KR-59-7-79-215 | vpngate | Korea Republic of | 192.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-59-7-79-215.ovpn) |
-| JP-153-170-155-182 | vpngate | Japan | 191.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-153-170-155-182.ovpn) |
-| TH-171-5-190-89 | vpngate | Thailand | 178.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-171-5-190-89.ovpn) |
-| JP-119-244-114-221 | vpngate | Japan | 162.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-119-244-114-221.ovpn) |
-| KR-14-40-19-177 | vpngate | Korea Republic of | 154.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-14-40-19-177.ovpn) |
-| JP-133-155-116-75 | vpngate | Japan | 133.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-133-155-116-75.ovpn) |
-| KR-59-15-245-216 | vpngate | Korea Republic of | 103.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-59-15-245-216.ovpn) |
-| KR-119-203-155-46 | vpngate | Korea Republic of | 97.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-119-203-155-46.ovpn) |
-| KR-175-213-239-59 | vpngate | Korea Republic of | 96.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-175-213-239-59.ovpn) |
-| TH-27-130-39-166 | vpngate | Thailand | 95.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-39-166.ovpn) |
-| KR-118-222-85-212 | vpngate | Korea Republic of | 92.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-222-85-212.ovpn) |
-| JP-60-126-217-205 | vpngate | Japan | 92.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-60-126-217-205.ovpn) |
-| KR-211-224-65-45 | vpngate | Korea Republic of | 86.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-211-224-65-45.ovpn) |
-| IN-106-51-189-183 | vpngate | India | 80.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/IN-106-51-189-183.ovpn) |
-| KR-222-238-181-128 | vpngate | Korea Republic of | 68.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-222-238-181-128.ovpn) |
-| KR-211-177-64-190 | vpngate | Korea Republic of | 67.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-211-177-64-190.ovpn) |
-| KR-211-221-198-244 | vpngate | Korea Republic of | 62.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-211-221-198-244.ovpn) |
-| KR-14-45-12-241 | vpngate | Korea Republic of | 60.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-14-45-12-241.ovpn) |
-| KR-27-117-189-235 | vpngate | Korea Republic of | 59.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-27-117-189-235.ovpn) |
-| KR-175-192-186-64 | vpngate | Korea Republic of | 56.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-175-192-186-64.ovpn) |
-| KR-183-105-106-174 | vpngate | Korea Republic of | 45.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-183-105-106-174.ovpn) |
-| RU-92-248-151-22 | vpngate | Russian Federation | 41.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-92-248-151-22.ovpn) |
-| KR-125-129-66-184 | vpngate | Korea Republic of | 33.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-125-129-66-184.ovpn) |
-| KR-118-33-212-232 | vpngate | Korea Republic of | 27.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-33-212-232.ovpn) |
-| JP-42-125-132-145 | vpngate | Japan | 24.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-42-125-132-145.ovpn) |
-| KR-121-154-37-176 | vpngate | Korea Republic of | 24.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-154-37-176.ovpn) |
-| KR-121-163-27-7 | vpngate | Korea Republic of | 21.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-163-27-7.ovpn) |
-| KR-49-166-176-121 | vpngate | Korea Republic of | 16.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-49-166-176-121.ovpn) |
+| JP-219-100-37-97 | vpngate | Japan | 1015.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-97.ovpn) |
+| JP-118-104-133-238 | vpngate | Japan | 965.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-118-104-133-238.ovpn) |
+| JP-223-133-135-144 | vpngate | Japan | 945.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-223-133-135-144.ovpn) |
+| JP-133-149-88-35 | vpngate | Japan | 884.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-133-149-88-35.ovpn) |
+| KR-58-120-95-249 | vpngate | Korea Republic of | 841.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-58-120-95-249.ovpn) |
+| JP-123-48-124-169 | vpngate | Japan | 809.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-123-48-124-169.ovpn) |
+| TH-183-89-8-141 | vpngate | Thailand | 640.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-183-89-8-141.ovpn) |
+| TH-183-88-237-254 | vpngate | Thailand | 603.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-183-88-237-254.ovpn) |
+| JP-219-100-37-163 | vpngate | Japan | 598.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-163.ovpn) |
+| IN-183-87-161-202 | vpngate | India | 521.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/IN-183-87-161-202.ovpn) |
+| JP-126-36-211-204 | vpngate | Japan | 507.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-126-36-211-204.ovpn) |
+| KR-222-232-103-200 | vpngate | Korea Republic of | 477.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-222-232-103-200.ovpn) |
+| KR-121-185-143-11 | vpngate | Korea Republic of | 465.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-185-143-11.ovpn) |
+| JP-133-149-94-50 | vpngate | Japan | 435.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-133-149-94-50.ovpn) |
+| TH-223-204-199-206 | vpngate | Thailand | 435.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-223-204-199-206.ovpn) |
+| PL-91-236-85-5 | vpngate | Poland | 391.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/PL-91-236-85-5.ovpn) |
+| JP-153-161-249-162 | vpngate | Japan | 362.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-153-161-249-162.ovpn) |
+| JP-219-100-37-107 | vpngate | Japan | 326.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-107.ovpn) |
+| JP-219-100-37-101 | vpngate | Japan | 321.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-101.ovpn) |
+| TH-27-130-39-85 | vpngate | Thailand | 316.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-39-85.ovpn) |
+| TH-223-205-247-10 | vpngate | Thailand | 292.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-223-205-247-10.ovpn) |
+| JP-219-100-37-87 | vpngate | Japan | 287.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-87.ovpn) |
+| JP-219-100-37-25 | vpngate | Japan | 283.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-25.ovpn) |
+| KR-220-120-133-103 | vpngate | Korea Republic of | 282.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-220-120-133-103.ovpn) |
+| JP-133-114-223-195 | vpngate | Japan | 272.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-133-114-223-195.ovpn) |
+| JP-219-100-37-8 | vpngate | Japan | 264.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-8.ovpn) |
+| JP-219-100-37-24 | vpngate | Japan | 263.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-24.ovpn) |
+| JP-219-100-37-20 | vpngate | Japan | 262.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-20.ovpn) |
+| JP-219-100-37-204 | vpngate | Japan | 260.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-204.ovpn) |
+| JP-219-100-37-195 | vpngate | Japan | 229.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-195.ovpn) |
+| JP-219-100-37-225 | vpngate | Japan | 222.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-225.ovpn) |
+| JP-153-129-199-60 | vpngate | Japan | 206.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-153-129-199-60.ovpn) |
+| KR-59-6-114-202 | vpngate | Korea Republic of | 180.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-59-6-114-202.ovpn) |
+| KR-183-97-161-50 | vpngate | Korea Republic of | 149.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-183-97-161-50.ovpn) |
+| TH-27-130-100-103 | vpngate | Thailand | 110.8 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-100-103.ovpn) |
+| KR-118-36-86-149 | vpngate | Korea Republic of | 101.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-36-86-149.ovpn) |
+| KR-183-97-71-143 | vpngate | Korea Republic of | 99.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-183-97-71-143.ovpn) |
+| RU-5-143-102-41 | vpngate | Russian Federation | 96.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-5-143-102-41.ovpn) |
+| KR-61-75-220-31 | vpngate | Korea Republic of | 96.2 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-61-75-220-31.ovpn) |
+| KR-221-154-186-32 | vpngate | Korea Republic of | 96.1 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-221-154-186-32.ovpn) |
+| JP-114-19-166-236 | vpngate | Japan | 95.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-114-19-166-236.ovpn) |
+| JP-126-108-96-231 | vpngate | Japan | 93.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-126-108-96-231.ovpn) |
+| KR-112-165-93-102 | vpngate | Korea Republic of | 90.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-112-165-93-102.ovpn) |
+| JP-153-232-30-226 | vpngate | Japan | 88.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-153-232-30-226.ovpn) |
+| RU-92-37-143-59 | vpngate | Russian Federation | 88.3 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-92-37-143-59.ovpn) |
+| JP-106-159-21-238 | vpngate | Japan | 86.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-106-159-21-238.ovpn) |
+| RU-31-200-224-121 | vpngate | Russian Federation | 82.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-31-200-224-121.ovpn) |
+| JP-153-232-107-80 | vpngate | Japan | 81.7 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-153-232-107-80.ovpn) |
+| KR-220-70-189-69 | vpngate | Korea Republic of | 73.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-220-70-189-69.ovpn) |
+| JP-124-44-124-148 | vpngate | Japan | 48.5 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-124-44-124-148.ovpn) |
+| KR-118-41-251-223 | vpngate | Korea Republic of | 37.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-41-251-223.ovpn) |
+| RU-188-191-13-39 | vpngate | Russian Federation | 30.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-188-191-13-39.ovpn) |
+| KR-121-156-82-27 | vpngate | Korea Republic of | 23.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-156-82-27.ovpn) |
+| KR-115-91-247-102 | vpngate | Korea Republic of | 21.6 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-115-91-247-102.ovpn) |
+| KR-210-223-231-217 | vpngate | Korea Republic of | 16.0 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-210-223-231-217.ovpn) |
+| JP-60-100-113-30 | vpngate | Japan | 7.4 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-60-100-113-30.ovpn) |
+| RU-212-20-43-5 | vpngate | Russian Federation | 5.9 | [ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-212-20-43-5.ovpn) |
