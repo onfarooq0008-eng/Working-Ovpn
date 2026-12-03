@@ -1,0 +1,59 @@
+name: Update working OVPN servers
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"   # every 3 hours (GitHub may delay a few minutes)
+  workflow_dispatch:          # manual run button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vpngate
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install OpenVPN
+        run: sudo apt-get update && sudo apt-get install -y openvpn iputils-ping
+
+      # Needed because openproxylist.com fills its list with JavaScript.
+      # If this step fails the run still continues with VPN Gate + previous servers.
+      - name: Install headless browser
+        continue-on-error: true
+        run: |
+          python3 -m pip install playwright pycountry
+          python3 -m playwright install --with-deps chromium
+
+      - name: Fetch, test (real handshake + connect) and pick best per country
+        env:
+          MAX_PER_COUNTRY: "2"
+          MIN_COUNTRIES: "20"
+        run: python3 scripts/vpngate.py
+
+      - name: Upload debug files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug
+          path: debug/
+          if-no-files-found: ignore
+          retention-days: 3
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update VPN servers $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi
