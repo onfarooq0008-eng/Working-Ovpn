@@ -1,0 +1,22 @@
+{
+  "per_country": {
+    "US": 2,
+    "GB": 6,
+    "IN": 8
+  },
+  "default_per_country": 3,
+  "min_countries": 20,
+  "min_total_to_publish": 5,
+  "require_verified": true,
+  "site": {
+    "url": "https://openproxylist.com/openvpn/",
+    "sweep_countries": true,
+    "max_pages_per_country": 3
+  },
+  "supplement": {
+    "vpngate": true
+  },
+  "deep_check": {
+    "enabled": true
+  }
+}

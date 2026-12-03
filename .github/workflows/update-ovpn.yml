@@ -1,0 +1,60 @@
+name: Update OpenVPN servers
+
+on:
+  schedule:
+    - cron: "7 */3 * * *"   # every 3 hours (UTC): 00:07, 03:07, 06:07 ...
+  workflow_dispatch:         # "Run workflow" button
+  push:                      # re-run right after you change the script or config
+    paths:
+      - "scripts/update_ovpn.py"
+      - "config.json"
+      - ".github/workflows/update-ovpn.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ovpn
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install OpenVPN client, Playwright and Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn
+          pip install --quiet playwright pycountry
+          python -m playwright install --with-deps chromium
+
+      - name: Collect, test and select servers
+        run: python scripts/update_ovpn.py
+
+      - name: Upload debug files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug
+          path: debug/
+          if-no-files-found: ignore
+          retention-days: 3
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A servers servers.json README.md
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Update OpenVPN servers ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push || { git pull --rebase --autostash && git push; }
+          fi
