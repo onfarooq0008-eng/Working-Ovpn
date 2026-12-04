@@ -1,59 +1,33 @@
 {
-  "updated": "2026-12-04 07:44 UTC",
-  "countries": 11,
-  "total": 13,
+  "updated": "2026-12-04 17:52 UTC",
+  "countries": 13,
+  "total": 10,
   "servers": [
     {
-      "name": "AU-125-253-56-120",
-      "cc": "AU",
-      "country": "Australia",
+      "name": "BR-177-35-123-75",
+      "cc": "BR",
+      "country": "Brazil",
       "source": "vpngate",
-      "ip": "125.253.56.120",
-      "speed_mbps": 72.5,
-      "ping_ms": "5",
-      "connect_seconds": 4.5,
-      "internet_ok": true,
+      "ip": "177.35.123.75",
+      "speed_mbps": 149.0,
+      "ping_ms": "40",
+      "connect_seconds": 11.5,
+      "internet_ok": false,
       "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/AU-125-253-56-120.ovpn"
+      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/BR-177-35-123-75.ovpn"
     },
     {
-      "name": "AU-101-185-28-157",
-      "cc": "AU",
-      "country": "Australia",
-      "source": "vpngate",
-      "ip": "101.185.28.157",
-      "speed_mbps": 45.4,
-      "ping_ms": "-",
-      "connect_seconds": 3.5,
-      "internet_ok": true,
-      "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/AU-101-185-28-157.ovpn"
-    },
-    {
-      "name": "GD-74-122-88-200",
-      "cc": "GD",
-      "country": "Grenada",
-      "source": "vpngate",
-      "ip": "74.122.88.200",
-      "speed_mbps": 2.3,
-      "ping_ms": "117",
-      "connect_seconds": 3.0,
-      "internet_ok": true,
-      "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/GD-74-122-88-200.ovpn"
-    },
-    {
-      "name": "JP-219-28-159-229",
+      "name": "JP-59-138-16-13",
       "cc": "JP",
       "country": "Japan",
       "source": "vpngate",
-      "ip": "219.28.159.229",
-      "speed_mbps": 978.9,
-      "ping_ms": "4",
+      "ip": "59.138.16.13",
+      "speed_mbps": 2349.4,
+      "ping_ms": "1",
       "connect_seconds": 3.0,
       "internet_ok": true,
       "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-28-159-229.ovpn"
+      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-59-138-16-13.ovpn"
     },
     {
       "name": "JP-182-21-103-60",
@@ -82,17 +56,17 @@
       "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-125-129-195-230.ovpn"
     },
     {
-      "name": "KR-221-149-211-116",
+      "name": "KR-121-168-33-231",
       "cc": "KR",
       "country": "Korea Republic of",
       "source": "vpngate",
-      "ip": "221.149.211.116",
-      "speed_mbps": 683.5,
-      "ping_ms": "31",
+      "ip": "121.168.33.231",
+      "speed_mbps": 497.2,
+      "ping_ms": "29",
       "connect_seconds": 3.0,
       "internet_ok": true,
       "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-221-149-211-116.ovpn"
+      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-168-33-231.ovpn"
     },
     {
       "name": "RU-81-2-45-246",
@@ -121,17 +95,17 @@
       "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-78-29-54-56.ovpn"
     },
     {
-      "name": "TH-27-130-28-201",
+      "name": "TH-184-82-89-70",
       "cc": "TH",
       "country": "Thailand",
       "source": "vpngate",
-      "ip": "27.130.28.201",
-      "speed_mbps": 354.3,
-      "ping_ms": "4",
-      "connect_seconds": 3.0,
+      "ip": "184.82.89.70",
+      "speed_mbps": 487.0,
+      "ping_ms": "8",
+      "connect_seconds": 3.5,
       "internet_ok": true,
       "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-28-201.ovpn"
+      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-184-82-89-70.ovpn"
     },
     {
       "name": "TH-27-130-177-165",
@@ -147,30 +121,17 @@
       "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-177-165.ovpn"
     },
     {
-      "name": "US-172-1-7-21",
-      "cc": "US",
-      "country": "United States",
+      "name": "VN-42-115-74-141",
+      "cc": "VN",
+      "country": "Viet Nam",
       "source": "vpngate",
-      "ip": "172.1.7.21",
-      "speed_mbps": 173.7,
-      "ping_ms": "11",
+      "ip": "42.115.74.141",
+      "speed_mbps": 188.4,
+      "ping_ms": "19",
       "connect_seconds": 3.5,
       "internet_ok": true,
       "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/US-172-1-7-21.ovpn"
-    },
-    {
-      "name": "US-207-171-55-103",
-      "cc": "US",
-      "country": "United States",
-      "source": "vpngate",
-      "ip": "207.171.55.103",
-      "speed_mbps": 120.7,
-      "ping_ms": "4",
-      "connect_seconds": 2.5,
-      "internet_ok": true,
-      "tested": "handshake+connect",
-      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/US-207-171-55-103.ovpn"
+      "url": "https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/VN-42-115-74-141.ovpn"
     }
   ]
 }
