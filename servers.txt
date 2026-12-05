@@ -1,8 +1,12 @@
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/AU-125-253-56-120.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-220-153-62-215.ovpn
 https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-219-100-37-177.ovpn
-https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-182-21-103-60.ovpn
 https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-59-15-129-198.ovpn
-https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-121-168-33-231.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-211-229-123-172.ovpn
 https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/NO-84-49-148-241.ovpn
-https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/PL-83-9-100-82.ovpn
-https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-78-29-54-56.ovpn
 https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-95-24-183-250.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/RU-92-37-142-24.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-184-82-89-70.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/TH-27-130-26-227.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/VN-113-22-236-14.ovpn
+https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/VN-118-68-245-151.ovpn
