@@ -1,14 +1,16 @@
 # Working OpenVPN servers
 
-Updated: 2027-01-01 06:27 UTC - 8 servers in 13 countries. Every file below completed a real OpenVPN handshake and connection in the last run (refreshed every 3 hours).
+Updated: 2027-01-01 17:16 UTC - 10 servers in 14 countries. Every file below completed a real OpenVPN handshake and connection in the last run (refreshed every 3 hours).
 
 | Country | Source | Speed (Mbps) | Connect (s) | Internet via tunnel | Link |
 |---|---|---|---|---|---|
-| Brazil (BR) | vpngate | 9.6 | 2.5 | yes | [BR-177-185-21-148.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/BR-177-185-21-148.ovpn) |
 | India (IN) | vpngate | 6.8 | 4.5 | yes | [IN-14-98-67-213.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/IN-14-98-67-213.ovpn) |
-| Japan (JP) | vpngate | 975.1 | 3.0 | yes | [JP-180-199-135-155.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-180-199-135-155.ovpn) |
-| Japan (JP) | vpngate | 963.7 | 3.5 | yes | [JP-121-103-218-83.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-121-103-218-83.ovpn) |
-| Korea Republic of (KR) | vpngate | 842.0 | 3.5 | yes | [KR-118-37-7-173.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-37-7-173.ovpn) |
-| Korea Republic of (KR) | vpngate | 805.4 | 3.5 | yes | [KR-125-133-234-181.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-125-133-234-181.ovpn) |
-| Netherlands (NL) | vpngate | 318.6 | 2.0 | no | [NL-193-7-203-190.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/NL-193-7-203-190.ovpn) |
-| Viet Nam (VN) | vpngate | 34.6 | 4.5 | yes | [VN-113-22-125-144.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/VN-113-22-125-144.ovpn) |
+| Japan (JP) | vpngate | 645.7 | 7.0 | yes | [JP-125-3-239-35.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-125-3-239-35.ovpn) |
+| Japan (JP) | vpngate | 596.9 | 3.0 | yes | [JP-27-91-114-206.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/JP-27-91-114-206.ovpn) |
+| Korea Republic of (KR) | vpngate | 599.5 | 3.0 | yes | [KR-220-71-31-7.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-220-71-31-7.ovpn) |
+| Korea Republic of (KR) | vpngate | 563.2 | 3.0 | yes | [KR-118-36-148-190.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/KR-118-36-148-190.ovpn) |
+| Netherlands (NL) | vpngate | 318.6 | 2.5 | no | [NL-193-7-203-190.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/NL-193-7-203-190.ovpn) |
+| Singapore (SG) | vpngate | 191.2 | 3.5 | yes | [SG-58-96-197-142.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/SG-58-96-197-142.ovpn) |
+| United Kingdom (GB) | vpngate | 35.3 | 4.0 | yes | [GB-80-5-6-188.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/GB-80-5-6-188.ovpn) |
+| United States (US) | vpngate | 545.0 | 1.5 | no | [US-64-44-31-151.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/US-64-44-31-151.ovpn) |
+| Viet Nam (VN) | vpngate | 34.6 | 3.5 | yes | [VN-113-22-125-144.ovpn](https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/main/servers/VN-113-22-125-144.ovpn) |
